@@ -1,11 +1,11 @@
 # Stage 1: Build Rust NIF
-FROM rust:1.83-bookworm AS nif-builder
+FROM rust:1.100.1-bookworm AS nif-builder
 
 RUN apt-get update && apt-get install -y git && rm -rf /var/lib/apt/lists/*
 
 # Clone labs crates (NIF dependencies)
 ARG LABS_REF=main
-RUN git clone --depth 1 --branch ${LABS_REF} https://github.com/cyanea-io/labs.git /build/labs
+RUN git clone --depth 1 --branch ${LABS_REF} https://github.com/cyanea-bio/labs.git /build/labs
 
 # Copy NIF source
 COPY native/cyanea_native /build/cyanea/native/cyanea_native
@@ -18,7 +18,7 @@ WORKDIR /build/cyanea/native/cyanea_native
 RUN cargo build --release
 
 # Stage 2: Build Elixir release
-FROM hexpm/elixir:1.17.3-erlang-27.2-debian-bookworm-20241202 AS elixir-builder
+FROM hexpm/elixir:1.19.5-erlang-28.3.1-debian-bookworm-20260610 AS elixir-builder
 
 RUN apt-get update && apt-get install -y build-essential git && rm -rf /var/lib/apt/lists/*
 

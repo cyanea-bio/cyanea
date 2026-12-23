@@ -696,7 +696,7 @@ cyanea-bio/                            # Parent directory (NOT a git repo)
 All 18 crates are **fully implemented** with 3,700+ tests passing. Each crate has a `docs/STATUS.md` with complete API documentation.
 
 ```
-labs/                                  # github.com/cyanea-io/labs
+labs/                                  # github.com/cyanea-bio/labs
 ├── Cargo.toml                         # Workspace manifest (18 crates)
 ├── cyanea-core/                       # Shared primitives: traits, errors (thiserror 2.x), SHA-256, zstd, mmap
 ├── cyanea-seq/                        # DNA/RNA/protein sequence types, FASTA/FASTQ parsing, k-mers, quality scores

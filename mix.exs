@@ -2,7 +2,7 @@ defmodule Cyanea.MixProject do
   use Mix.Project
 
   @version "0.1.0"
-  @source_url "https://github.com/cyanea-io/cyanea"
+  @source_url "https://github.com/cyanea-bio/cyanea"
 
   def project do
     [

@@ -1,13 +1,11 @@
 <p align="center">
   <a href="https://cyanea.bio">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyanea-bio/.github/main/brand/lockup-colour-dark.svg">
-      <img alt="Cyanea" src="https://raw.githubusercontent.com/cyanea-bio/.github/main/brand/lockup-colour.svg" height="52">
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="The Cyanea platform: notebooks that give the same answer again" src=".github/assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
-
-<h3 align="center">Cyanea Platform</h3>
 
 <p align="center">The open-source, self-hostable Cyanea node: versioned, provenance-tracked notebooks, datasets and protocols that re-run.</p>
 
